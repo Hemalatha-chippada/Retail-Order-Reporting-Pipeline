@@ -1,0 +1,15 @@
+RETAIL ETL VALIDATION REPORT
+Source: Python output CSVs (not MySQL)
+PASS: Clean rows - 49000
+PASS: Invalid rows - 400
+PASS: Superseded rows - 600
+PASS: All source rows exactly once - True
+PASS: Unique line IDs - 49000
+PASS: Monthly groups - 72
+PASS: Summary lines - 49000
+PASS: Delivered lines - 36159
+PASS: Delivered units - 163075
+PASS: Sales paise - 14431580863
+PASS: January EAST APP - (705, 521, 2441, 216191668)
+Passed: 11/11
+Region sales (paise): {'NORTH': 3668100427, 'WEST': 3613724057, 'EAST': 3585360477, 'SOUTH': 3564395902}

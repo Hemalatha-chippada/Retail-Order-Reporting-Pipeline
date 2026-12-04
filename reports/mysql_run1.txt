@@ -1,0 +1,43 @@
+RETAIL ETL VALIDATION REPORT
+Source: MySQL
+PASS: Clean rows - 49000
+PASS: Invalid rows - 400
+PASS: Superseded rows - 600
+PASS: All source rows exactly once - True
+PASS: Unique line IDs - 49000
+PASS: Monthly groups - 72
+PASS: Summary lines - 49000
+PASS: Delivered lines - 36159
+PASS: Delivered units - 163075
+PASS: Sales paise - 14431580863
+PASS: January EAST APP - (705, 521, 2441, 216191668)
+Passed: 11/11
+Region sales (paise): {'NORTH': 3668100427, 'WEST': 3613724057, 'EAST': 3585360477, 'SOUTH': 3564395902}
+('clean_rows', 'validation_failures', 'superseded', 'accounted_rows')
+(49000, 400, 600, 50000)
+('total_rows', 'unique_source_rows', 'first_row', 'last_row')
+(50000, 50000, 1, 50000)
+('reason', 'row_count')
+('DUPLICATE_SUPERSEDED', 600)
+('INVALID_DISCOUNT', 34)
+('INVALID_ORDER_DATE', 45)
+('INVALID_ORDER_STATUS', 34)
+('INVALID_PRICE', 84)
+('INVALID_QUANTITY', 45)
+('INVALID_REGION', 34)
+('INVALID_SALES_CHANNEL', 34)
+('INVALID_UPDATED_AT', 40)
+('MISSING_REQUIRED', 50)
+('groups_count', 'total_lines', 'delivered_lines', 'delivered_units', 'net_sales_paise', 'net_sales_inr')
+(72, Decimal('49000'), Decimal('36159'), Decimal('163075'), Decimal('14431580863'), Decimal('144315808.6300'))
+('order_month', 'region', 'sales_channel', 'line_count', 'delivered_lines', 'delivered_units', 'net_sales_paise', 'net_sales_inr')
+('2026-01', 'EAST', 'APP', 705, 521, 2441, 216191668, Decimal('2161916.6800'))
+('region', 'total_lines', 'delivered_lines', 'delivered_units', 'net_sales_inr')
+('NORTH', Decimal('12431'), Decimal('9152'), Decimal('41270'), Decimal('36681004.2700'))
+('WEST', Decimal('12282'), Decimal('9053'), Decimal('41067'), Decimal('36137240.5700'))
+('EAST', Decimal('12117'), Decimal('8971'), Decimal('40562'), Decimal('35853604.7700'))
+('SOUTH', Decimal('12170'), Decimal('8983'), Decimal('40176'), Decimal('35643959.0200'))
+('total_lines', 'delivered_lines', 'delivered_units', 'net_sales_paise')
+(49000, Decimal('36159'), Decimal('163075'), Decimal('14431580863'))
+('order_month', 'region', 'sales_channel')
+
